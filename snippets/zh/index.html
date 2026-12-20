@@ -1,0 +1,177 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>12 条免费开发片段，含 Git 命令、AI 提示词和 Markdown · 片盘</title>
+<meta name="description" content="在线搜索、复制 Git 命令、代码审查提示词和 Markdown 片段，写 PR、报 Bug 都能用。也可以免费下载整包，导入 Mac、iPhone 或 iPad 上的片盘。">
+<meta name="theme-color" content="#fffbf4">
+<link rel="canonical" href="https://xiaojinwhu.github.io/pianpan-support/snippets/zh/">
+<link rel="alternate" hreflang="en" href="https://xiaojinwhu.github.io/pianpan-support/snippets/">
+<link rel="alternate" hreflang="zh-Hans" href="https://xiaojinwhu.github.io/pianpan-support/snippets/zh/">
+<link rel="alternate" hreflang="x-default" href="https://xiaojinwhu.github.io/pianpan-support/snippets/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="PianPan">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:url" content="https://xiaojinwhu.github.io/pianpan-support/snippets/zh/">
+<meta property="og:title" content="12 条免费开发片段，含 Git 命令、AI 提示词和 Markdown · 片盘">
+<meta property="og:description" content="在线搜索、复制 Git 命令、代码审查提示词和 Markdown 片段，写 PR、报 Bug 都能用。也可以免费下载整包，导入 Mac、iPhone 或 iPad 上的片盘。">
+<meta property="og:image" content="https://xiaojinwhu.github.io/pianpan-support/snippets/cover-zh.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="12 条免费开发片段，含 Git 命令、AI 提示词和 Markdown · 片盘">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../../icon.png">
+<link rel="stylesheet" href="../pack.css">
+<script src="../pack.js" defer></script>
+<noscript><style>.tools,button{display:none!important}</style></noscript>
+</head>
+<body>
+<header>
+<a class="brand" href="#app"><img src="../../icon.png" alt="" width="44" height="44">片盘<small>个人片段库</small></a>
+<nav><a class="support" href="../../support.html#zh">使用支持</a>
+<a id="locale" href="../" lang="en" hreflang="en"><svg aria-hidden="true" viewBox="0 0 24 24" width="20" height="20" stroke="currentColor" fill="none" stroke-width="1.9" stroke-linejoin="round" stroke-linecap="round"><circle cx="12" cy="12" r="9.5"/><ellipse cx="12" cy="12" rx="4" ry="9.5"/><path d="M3 12h18"/></svg> English</a>
+<a class="dark" href="https://apps.apple.com/app/apple-store/id6848228675?pt=129100970&amp;ct=PianPanDevPack&amp;mt=8">查看片盘 <svg aria-hidden="true" viewBox="0 0 24 24" width="20" height="20" stroke="currentColor" fill="none" stroke-width="1.9" stroke-linejoin="round" stroke-linecap="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a></nav>
+</header>
+<main>
+<section class="hero" aria-labelledby="headline">
+<div class="intro">
+<a class="eyebrow" href="#library"><svg aria-hidden="true" viewBox="0 0 24 24" width="20" height="20" stroke="currentColor" fill="none" stroke-width="1.9" stroke-linejoin="round" stroke-linecap="round"><path fill="currentColor" stroke="none" d="M10 2Q10.8 12 20 13 10.8 14 10 24 9.2 14 0 13 9.2 12 10 2ZM19 0Q19.5 5 24 5.4 19.5 6 19 11 18.5 6 14 5.4 18.5 5 19 0Z"/></svg> 免费片段包</a>
+<h1 id="headline">12 条常用<br><em>开发片段<svg aria-hidden="true" viewBox="0 0 185 19" preserveAspectRatio="none"><path d="M2 14C49 -1 140 -5 184 12C186 13 185 16 182 15C125 6 60 11 5 19C1 19 -1 16 2 14Z"/></svg></em></h1>
+<p>Git 命令、AI 提示词、Markdown 提纲，打开网页就能复制，无需安装 App。</p>
+<div class="buttons"><a class="primary download" href="../developer-zh.json" download="developer-zh.json"><svg aria-hidden="true" viewBox="0 0 24 24" width="20" height="20" stroke="currentColor" fill="none" stroke-width="1.9" stroke-linejoin="round" stroke-linecap="round"><path d="M12 3v12m-5-5 5 5 5-5M4 16v2q0 3 3 3h10q3 0 3-3v-2"/></svg> 免费下载片段包</a>
+<a class="how" href="#import">如何导入 <svg aria-hidden="true" viewBox="0 0 24 24" width="20" height="20" stroke="currentColor" fill="none" stroke-width="1.9" stroke-linejoin="round" stroke-linecap="round"><path d="m6 9 6 6 6-6"/></svg></a></div>
+</div>
+<div class="demo"><div class="deck"><i><svg aria-hidden="true" viewBox="0 0 24 24" width="20" height="20" stroke="currentColor" fill="none" stroke-width="1.9" stroke-linejoin="round" stroke-linecap="round"><path fill="currentColor" stroke="none" d="M12 0Q13 11 24 12 13 13 12 24 11 13 0 12 11 11 12 0Z"/></svg><svg aria-hidden="true" viewBox="0 0 24 24" width="20" height="20" stroke="currentColor" fill="none" stroke-width="1.9" stroke-linejoin="round" stroke-linecap="round"><path fill="currentColor" stroke="none" d="M12 0Q13 11 24 12 13 13 12 24 11 13 0 12 11 11 12 0Z"/></svg></i><a href="#pr-description" class="sample markdown"><div class="row"><span class="label"><svg aria-hidden="true" viewBox="0 0 24 24" width="20" height="20" stroke="currentColor" fill="none" stroke-width="1.9" stroke-linejoin="round" stroke-linecap="round"><path d="M3 5h18M3 10h10M3 15h18M3 20h14"/></svg>Markdown</span><span>PR 描述</span></div></a><a href="#code-review" class="sample prompts"><div class="row"><span class="label"><svg aria-hidden="true" viewBox="0 0 24 24" width="20" height="20" stroke="currentColor" fill="none" stroke-width="1.9" stroke-linejoin="round" stroke-linecap="round"><path fill="currentColor" stroke="none" d="M10 2Q10.8 12 20 13 10.8 14 10 24 9.2 14 0 13 9.2 12 10 2ZM19 0Q19.5 5 24 5.4 19.5 6 19 11 18.5 6 14 5.4 18.5 5 19 0Z"/></svg>AI 提示词</span><span>代码审查</span></div></a><div class="sample git"><div class="row"><span class="label"><svg aria-hidden="true" viewBox="0 0 24 24" width="20" height="20" stroke="currentColor" fill="none" stroke-width="1.9" stroke-linejoin="round" stroke-linecap="round"><rect x="2" y="4" width="20" height="16" rx="3"/><path d="m6 9 3 3-3 3m6 0h5"/></svg>Git</span><span>最近 10 次提交</span></div><div class="command"><code>git log --oneline -10</code><button type="button" class="copy" data-copy="git-log" aria-label="复制 · 最近 10 次提交"><svg aria-hidden="true" viewBox="0 0 24 24" width="20" height="20" stroke="currentColor" fill="none" stroke-width="1.9" stroke-linejoin="round" stroke-linecap="round"><rect x="8" y="8" width="13" height="13" rx="3"/><path d="M5 16c-1.5 0-2-1-2-2V6q0-3 3-3h8q2 0 2 2"/></svg><svg aria-hidden="true" viewBox="0 0 24 24" width="20" height="20" stroke="currentColor" fill="none" stroke-width="1.9" stroke-linejoin="round" stroke-linecap="round"><path d="m4 12 5 5L20 6"/></svg><span>复制</span></button></div></div></div></div>
+</section>
+<section id="library" aria-label="片段库">
+<div class="tools">
+<div class="filters" role="group" aria-label="筛选片段"><button type="button" data-filter="all" aria-pressed="true">全部</button><button type="button" data-filter="git" aria-pressed="false">Git</button><button type="button" data-filter="prompts" aria-pressed="false">AI 提示词</button><button type="button" data-filter="markdown" aria-pressed="false">Markdown</button></div>
+<label class="search"><svg aria-hidden="true" viewBox="0 0 24 24" width="20" height="20" stroke="currentColor" fill="none" stroke-width="1.9" stroke-linejoin="round" stroke-linecap="round"><circle cx="10.5" cy="10.5" r="7.5"/><path d="m16 16 5 5"/></svg><input type="search" placeholder="搜索片段" aria-label="搜索片段" aria-keyshortcuts="/" maxlength="160" autocomplete="off" spellcheck="false"><kbd>/</kbd></label>
+</div>
+<noscript><p>选中文字即可手动复制，也可以免费下载片段包。</p></noscript>
+<div class="sr" id="count" role="status"></div>
+<div class="grid"><article class="git" id="git-log" data-type="git">
+<div class="row"><span class="label"><svg aria-hidden="true" viewBox="0 0 24 24" width="20" height="20" stroke="currentColor" fill="none" stroke-width="1.9" stroke-linejoin="round" stroke-linecap="round"><rect x="2" y="4" width="20" height="16" rx="3"/><path d="m6 9 3 3-3 3m6 0h5"/></svg>Git</span><button type="button" class="permalink" aria-label="复制链接 · 最近 10 次提交" title="复制链接"><svg aria-hidden="true" viewBox="0 0 24 24" width="20" height="20" stroke="currentColor" fill="none" stroke-width="1.9" stroke-linejoin="round" stroke-linecap="round"><path d="m9 15 6-6m-4-2 2-2a4.25 4.25 0 0 1 6 6l-2 2m-4 4-2 2a4.25 4.25 0 0 1-6-6l2-2"/></svg><svg aria-hidden="true" viewBox="0 0 24 24" width="20" height="20" stroke="currentColor" fill="none" stroke-width="1.9" stroke-linejoin="round" stroke-linecap="round"><path d="m4 12 5 5L20 6"/></svg></button></div>
+<h3>最近 10 次提交</h3><pre id="body-git-log">git log --oneline -10</pre><p class="note">每次提交只占一行，最新的排在前面。</p>
+<div class="actions"><button type="button" class="copy" data-copy="git-log" aria-label="复制 · 最近 10 次提交"><svg aria-hidden="true" viewBox="0 0 24 24" width="20" height="20" stroke="currentColor" fill="none" stroke-width="1.9" stroke-linejoin="round" stroke-linecap="round"><rect x="8" y="8" width="13" height="13" rx="3"/><path d="M5 16c-1.5 0-2-1-2-2V6q0-3 3-3h8q2 0 2 2"/></svg><svg aria-hidden="true" viewBox="0 0 24 24" width="20" height="20" stroke="currentColor" fill="none" stroke-width="1.9" stroke-linejoin="round" stroke-linecap="round"><path d="m4 12 5 5L20 6"/></svg><span>复制</span></button></div></article>
+<article class="prompts" id="code-review" data-type="prompts">
+<div class="row"><span class="label"><svg aria-hidden="true" viewBox="0 0 24 24" width="20" height="20" stroke="currentColor" fill="none" stroke-width="1.9" stroke-linejoin="round" stroke-linecap="round"><path fill="currentColor" stroke="none" d="M10 2Q10.8 12 20 13 10.8 14 10 24 9.2 14 0 13 9.2 12 10 2ZM19 0Q19.5 5 24 5.4 19.5 6 19 11 18.5 6 14 5.4 18.5 5 19 0Z"/></svg>AI 提示词</span><button type="button" class="permalink" aria-label="复制链接 · 代码审查" title="复制链接"><svg aria-hidden="true" viewBox="0 0 24 24" width="20" height="20" stroke="currentColor" fill="none" stroke-width="1.9" stroke-linejoin="round" stroke-linecap="round"><path d="m9 15 6-6m-4-2 2-2a4.25 4.25 0 0 1 6 6l-2 2m-4 4-2 2a4.25 4.25 0 0 1-6-6l2-2"/></svg><svg aria-hidden="true" viewBox="0 0 24 24" width="20" height="20" stroke="currentColor" fill="none" stroke-width="1.9" stroke-linejoin="round" stroke-linecap="round"><path d="m4 12 5 5L20 6"/></svg></button></div>
+<h3>代码审查</h3><pre id="body-code-review">审查下面的代码变更，找出会影响程序行为的缺陷。按影响程度排序，逐条列出文件与行号、能触发问题的输入，以及最小修复方案。若没有发现缺陷，指出尚未验证的部分。</pre>
+<div class="actions"><button type="button" class="copy" data-copy="code-review" aria-label="复制 · 代码审查"><svg aria-hidden="true" viewBox="0 0 24 24" width="20" height="20" stroke="currentColor" fill="none" stroke-width="1.9" stroke-linejoin="round" stroke-linecap="round"><rect x="8" y="8" width="13" height="13" rx="3"/><path d="M5 16c-1.5 0-2-1-2-2V6q0-3 3-3h8q2 0 2 2"/></svg><svg aria-hidden="true" viewBox="0 0 24 24" width="20" height="20" stroke="currentColor" fill="none" stroke-width="1.9" stroke-linejoin="round" stroke-linecap="round"><path d="m4 12 5 5L20 6"/></svg><span>复制</span></button></div></article>
+<article class="markdown" id="pr-description" data-type="markdown">
+<div class="row"><span class="label"><svg aria-hidden="true" viewBox="0 0 24 24" width="20" height="20" stroke="currentColor" fill="none" stroke-width="1.9" stroke-linejoin="round" stroke-linecap="round"><path d="M3 5h18M3 10h10M3 15h18M3 20h14"/></svg>Markdown</span><button type="button" class="permalink" aria-label="复制链接 · PR 描述" title="复制链接"><svg aria-hidden="true" viewBox="0 0 24 24" width="20" height="20" stroke="currentColor" fill="none" stroke-width="1.9" stroke-linejoin="round" stroke-linecap="round"><path d="m9 15 6-6m-4-2 2-2a4.25 4.25 0 0 1 6 6l-2 2m-4 4-2 2a4.25 4.25 0 0 1-6-6l2-2"/></svg><svg aria-hidden="true" viewBox="0 0 24 24" width="20" height="20" stroke="currentColor" fill="none" stroke-width="1.9" stroke-linejoin="round" stroke-linecap="round"><path d="m4 12 5 5L20 6"/></svg></button></div>
+<h3>PR 描述</h3><pre id="body-pr-description">## 背景
+[要解决什么问题？]
+
+## 改动
+- [改了什么，为什么这样改？]
+
+## 验证
+- [ ] [操作步骤及预期结果]
+
+## 回退
+[如何撤销这次改动？]</pre>
+<div class="actions"><button class="more" type="button" aria-expanded="false" aria-controls="body-pr-description">展开全文<svg aria-hidden="true" viewBox="0 0 24 24" width="20" height="20" stroke="currentColor" fill="none" stroke-width="1.9" stroke-linejoin="round" stroke-linecap="round"><path d="m6 9 6 6 6-6"/></svg></button><button type="button" class="copy" data-copy="pr-description" aria-label="复制 · PR 描述"><svg aria-hidden="true" viewBox="0 0 24 24" width="20" height="20" stroke="currentColor" fill="none" stroke-width="1.9" stroke-linejoin="round" stroke-linecap="round"><rect x="8" y="8" width="13" height="13" rx="3"/><path d="M5 16c-1.5 0-2-1-2-2V6q0-3 3-3h8q2 0 2 2"/></svg><svg aria-hidden="true" viewBox="0 0 24 24" width="20" height="20" stroke="currentColor" fill="none" stroke-width="1.9" stroke-linejoin="round" stroke-linecap="round"><path d="m4 12 5 5L20 6"/></svg><span>复制</span></button></div></article>
+<article class="git" id="git-diff" data-type="git">
+<div class="row"><span class="label"><svg aria-hidden="true" viewBox="0 0 24 24" width="20" height="20" stroke="currentColor" fill="none" stroke-width="1.9" stroke-linejoin="round" stroke-linecap="round"><rect x="2" y="4" width="20" height="16" rx="3"/><path d="m6 9 3 3-3 3m6 0h5"/></svg>Git</span><button type="button" class="permalink" aria-label="复制链接 · 未暂存文件" title="复制链接"><svg aria-hidden="true" viewBox="0 0 24 24" width="20" height="20" stroke="currentColor" fill="none" stroke-width="1.9" stroke-linejoin="round" stroke-linecap="round"><path d="m9 15 6-6m-4-2 2-2a4.25 4.25 0 0 1 6 6l-2 2m-4 4-2 2a4.25 4.25 0 0 1-6-6l2-2"/></svg><svg aria-hidden="true" viewBox="0 0 24 24" width="20" height="20" stroke="currentColor" fill="none" stroke-width="1.9" stroke-linejoin="round" stroke-linecap="round"><path d="m4 12 5 5L20 6"/></svg></button></div>
+<h3>未暂存文件</h3><pre id="body-git-diff">git diff --name-only</pre><p class="note">列出已跟踪但有改动尚未暂存的文件。</p>
+<div class="actions"><button type="button" class="copy" data-copy="git-diff" aria-label="复制 · 未暂存文件"><svg aria-hidden="true" viewBox="0 0 24 24" width="20" height="20" stroke="currentColor" fill="none" stroke-width="1.9" stroke-linejoin="round" stroke-linecap="round"><rect x="8" y="8" width="13" height="13" rx="3"/><path d="M5 16c-1.5 0-2-1-2-2V6q0-3 3-3h8q2 0 2 2"/></svg><svg aria-hidden="true" viewBox="0 0 24 24" width="20" height="20" stroke="currentColor" fill="none" stroke-width="1.9" stroke-linejoin="round" stroke-linecap="round"><path d="m4 12 5 5L20 6"/></svg><span>复制</span></button></div></article>
+<article class="prompts" id="edge-cases" data-type="prompts">
+<div class="row"><span class="label"><svg aria-hidden="true" viewBox="0 0 24 24" width="20" height="20" stroke="currentColor" fill="none" stroke-width="1.9" stroke-linejoin="round" stroke-linecap="round"><path fill="currentColor" stroke="none" d="M10 2Q10.8 12 20 13 10.8 14 10 24 9.2 14 0 13 9.2 12 10 2ZM19 0Q19.5 5 24 5.4 19.5 6 19 11 18.5 6 14 5.4 18.5 5 19 0Z"/></svg>AI 提示词</span><button type="button" class="permalink" aria-label="复制链接 · 边界测试" title="复制链接"><svg aria-hidden="true" viewBox="0 0 24 24" width="20" height="20" stroke="currentColor" fill="none" stroke-width="1.9" stroke-linejoin="round" stroke-linecap="round"><path d="m9 15 6-6m-4-2 2-2a4.25 4.25 0 0 1 6 6l-2 2m-4 4-2 2a4.25 4.25 0 0 1-6-6l2-2"/></svg><svg aria-hidden="true" viewBox="0 0 24 24" width="20" height="20" stroke="currentColor" fill="none" stroke-width="1.9" stroke-linejoin="round" stroke-linecap="round"><path d="m4 12 5 5L20 6"/></svg></button></div>
+<h3>边界测试</h3><pre id="body-edge-cases">根据函数约定列一张精简的测试表，覆盖正常输入、边界值和无效输入。每行写明预期结果，以及这项测试能发现的缺陷。约定不明确的地方请单独标注。</pre>
+<div class="actions"><button type="button" class="copy" data-copy="edge-cases" aria-label="复制 · 边界测试"><svg aria-hidden="true" viewBox="0 0 24 24" width="20" height="20" stroke="currentColor" fill="none" stroke-width="1.9" stroke-linejoin="round" stroke-linecap="round"><rect x="8" y="8" width="13" height="13" rx="3"/><path d="M5 16c-1.5 0-2-1-2-2V6q0-3 3-3h8q2 0 2 2"/></svg><svg aria-hidden="true" viewBox="0 0 24 24" width="20" height="20" stroke="currentColor" fill="none" stroke-width="1.9" stroke-linejoin="round" stroke-linecap="round"><path d="m4 12 5 5L20 6"/></svg><span>复制</span></button></div></article>
+<article class="markdown" id="bug-report" data-type="markdown">
+<div class="row"><span class="label"><svg aria-hidden="true" viewBox="0 0 24 24" width="20" height="20" stroke="currentColor" fill="none" stroke-width="1.9" stroke-linejoin="round" stroke-linecap="round"><path d="M3 5h18M3 10h10M3 15h18M3 20h14"/></svg>Markdown</span><button type="button" class="permalink" aria-label="复制链接 · Bug 报告" title="复制链接"><svg aria-hidden="true" viewBox="0 0 24 24" width="20" height="20" stroke="currentColor" fill="none" stroke-width="1.9" stroke-linejoin="round" stroke-linecap="round"><path d="m9 15 6-6m-4-2 2-2a4.25 4.25 0 0 1 6 6l-2 2m-4 4-2 2a4.25 4.25 0 0 1-6-6l2-2"/></svg><svg aria-hidden="true" viewBox="0 0 24 24" width="20" height="20" stroke="currentColor" fill="none" stroke-width="1.9" stroke-linejoin="round" stroke-linecap="round"><path d="m4 12 5 5L20 6"/></svg></button></div>
+<h3>Bug 报告</h3><pre id="body-bug-report">## 环境
+[应用版本、操作系统和设备]
+
+## 复现步骤
+1. [初始状态]
+2. [触发操作]
+
+## 预期结果
+[预期行为]
+
+## 实际结果
+[实际行为及出现频率]
+
+## 证据
+[已脱敏的日志或截图]</pre>
+<div class="actions"><button class="more" type="button" aria-expanded="false" aria-controls="body-bug-report">展开全文<svg aria-hidden="true" viewBox="0 0 24 24" width="20" height="20" stroke="currentColor" fill="none" stroke-width="1.9" stroke-linejoin="round" stroke-linecap="round"><path d="m6 9 6 6 6-6"/></svg></button><button type="button" class="copy" data-copy="bug-report" aria-label="复制 · Bug 报告"><svg aria-hidden="true" viewBox="0 0 24 24" width="20" height="20" stroke="currentColor" fill="none" stroke-width="1.9" stroke-linejoin="round" stroke-linecap="round"><rect x="8" y="8" width="13" height="13" rx="3"/><path d="M5 16c-1.5 0-2-1-2-2V6q0-3 3-3h8q2 0 2 2"/></svg><svg aria-hidden="true" viewBox="0 0 24 24" width="20" height="20" stroke="currentColor" fill="none" stroke-width="1.9" stroke-linejoin="round" stroke-linecap="round"><path d="m4 12 5 5L20 6"/></svg><span>复制</span></button></div></article>
+<article class="git" id="git-staged" data-type="git">
+<div class="row"><span class="label"><svg aria-hidden="true" viewBox="0 0 24 24" width="20" height="20" stroke="currentColor" fill="none" stroke-width="1.9" stroke-linejoin="round" stroke-linecap="round"><rect x="2" y="4" width="20" height="16" rx="3"/><path d="m6 9 3 3-3 3m6 0h5"/></svg>Git</span><button type="button" class="permalink" aria-label="复制链接 · 暂存改动统计" title="复制链接"><svg aria-hidden="true" viewBox="0 0 24 24" width="20" height="20" stroke="currentColor" fill="none" stroke-width="1.9" stroke-linejoin="round" stroke-linecap="round"><path d="m9 15 6-6m-4-2 2-2a4.25 4.25 0 0 1 6 6l-2 2m-4 4-2 2a4.25 4.25 0 0 1-6-6l2-2"/></svg><svg aria-hidden="true" viewBox="0 0 24 24" width="20" height="20" stroke="currentColor" fill="none" stroke-width="1.9" stroke-linejoin="round" stroke-linecap="round"><path d="m4 12 5 5L20 6"/></svg></button></div>
+<h3>暂存改动统计</h3><pre id="body-git-staged">git diff --cached --stat</pre><p class="note">提交前，按文件查看已暂存的增删行数。</p>
+<div class="actions"><button type="button" class="copy" data-copy="git-staged" aria-label="复制 · 暂存改动统计"><svg aria-hidden="true" viewBox="0 0 24 24" width="20" height="20" stroke="currentColor" fill="none" stroke-width="1.9" stroke-linejoin="round" stroke-linecap="round"><rect x="8" y="8" width="13" height="13" rx="3"/><path d="M5 16c-1.5 0-2-1-2-2V6q0-3 3-3h8q2 0 2 2"/></svg><svg aria-hidden="true" viewBox="0 0 24 24" width="20" height="20" stroke="currentColor" fill="none" stroke-width="1.9" stroke-linejoin="round" stroke-linecap="round"><path d="m4 12 5 5L20 6"/></svg><span>复制</span></button></div></article>
+<article class="prompts" id="trace-a-failure" data-type="prompts">
+<div class="row"><span class="label"><svg aria-hidden="true" viewBox="0 0 24 24" width="20" height="20" stroke="currentColor" fill="none" stroke-width="1.9" stroke-linejoin="round" stroke-linecap="round"><path fill="currentColor" stroke="none" d="M10 2Q10.8 12 20 13 10.8 14 10 24 9.2 14 0 13 9.2 12 10 2ZM19 0Q19.5 5 24 5.4 19.5 6 19 11 18.5 6 14 5.4 18.5 5 19 0Z"/></svg>AI 提示词</span><button type="button" class="permalink" aria-label="复制链接 · 故障定位" title="复制链接"><svg aria-hidden="true" viewBox="0 0 24 24" width="20" height="20" stroke="currentColor" fill="none" stroke-width="1.9" stroke-linejoin="round" stroke-linecap="round"><path d="m9 15 6-6m-4-2 2-2a4.25 4.25 0 0 1 6 6l-2 2m-4 4-2 2a4.25 4.25 0 0 1-6-6l2-2"/></svg><svg aria-hidden="true" viewBox="0 0 24 24" width="20" height="20" stroke="currentColor" fill="none" stroke-width="1.9" stroke-linejoin="round" stroke-linecap="round"><path d="m4 12 5 5L20 6"/></svg></button></div>
+<h3>故障定位</h3><pre id="body-trace-a-failure">阅读下面的报错和调用栈，把已知事实与推测分开。按可能性列出两个原因，各给出一项只读检查，并说明什么结果能排除该原因。</pre>
+<div class="actions"><button type="button" class="copy" data-copy="trace-a-failure" aria-label="复制 · 故障定位"><svg aria-hidden="true" viewBox="0 0 24 24" width="20" height="20" stroke="currentColor" fill="none" stroke-width="1.9" stroke-linejoin="round" stroke-linecap="round"><rect x="8" y="8" width="13" height="13" rx="3"/><path d="M5 16c-1.5 0-2-1-2-2V6q0-3 3-3h8q2 0 2 2"/></svg><svg aria-hidden="true" viewBox="0 0 24 24" width="20" height="20" stroke="currentColor" fill="none" stroke-width="1.9" stroke-linejoin="round" stroke-linecap="round"><path d="m4 12 5 5L20 6"/></svg><span>复制</span></button></div></article>
+<article class="markdown" id="release-notes" data-type="markdown">
+<div class="row"><span class="label"><svg aria-hidden="true" viewBox="0 0 24 24" width="20" height="20" stroke="currentColor" fill="none" stroke-width="1.9" stroke-linejoin="round" stroke-linecap="round"><path d="M3 5h18M3 10h10M3 15h18M3 20h14"/></svg>Markdown</span><button type="button" class="permalink" aria-label="复制链接 · 更新日志" title="复制链接"><svg aria-hidden="true" viewBox="0 0 24 24" width="20" height="20" stroke="currentColor" fill="none" stroke-width="1.9" stroke-linejoin="round" stroke-linecap="round"><path d="m9 15 6-6m-4-2 2-2a4.25 4.25 0 0 1 6 6l-2 2m-4 4-2 2a4.25 4.25 0 0 1-6-6l2-2"/></svg><svg aria-hidden="true" viewBox="0 0 24 24" width="20" height="20" stroke="currentColor" fill="none" stroke-width="1.9" stroke-linejoin="round" stroke-linecap="round"><path d="m4 12 5 5L20 6"/></svg></button></div>
+<h3>更新日志</h3><pre id="body-release-notes">## [版本号] — [YYYY-MM-DD]
+
+### 新增
+- [用户现在可以做什么]
+
+### 修复
+- [问题表现及触发条件]
+
+### 升级说明
+- [升级时需要执行的操作，如有]</pre>
+<div class="actions"><button class="more" type="button" aria-expanded="false" aria-controls="body-release-notes">展开全文<svg aria-hidden="true" viewBox="0 0 24 24" width="20" height="20" stroke="currentColor" fill="none" stroke-width="1.9" stroke-linejoin="round" stroke-linecap="round"><path d="m6 9 6 6 6-6"/></svg></button><button type="button" class="copy" data-copy="release-notes" aria-label="复制 · 更新日志"><svg aria-hidden="true" viewBox="0 0 24 24" width="20" height="20" stroke="currentColor" fill="none" stroke-width="1.9" stroke-linejoin="round" stroke-linecap="round"><rect x="8" y="8" width="13" height="13" rx="3"/><path d="M5 16c-1.5 0-2-1-2-2V6q0-3 3-3h8q2 0 2 2"/></svg><svg aria-hidden="true" viewBox="0 0 24 24" width="20" height="20" stroke="currentColor" fill="none" stroke-width="1.9" stroke-linejoin="round" stroke-linecap="round"><path d="m4 12 5 5L20 6"/></svg><span>复制</span></button></div></article>
+<article class="git" id="git-branch" data-type="git">
+<div class="row"><span class="label"><svg aria-hidden="true" viewBox="0 0 24 24" width="20" height="20" stroke="currentColor" fill="none" stroke-width="1.9" stroke-linejoin="round" stroke-linecap="round"><rect x="2" y="4" width="20" height="16" rx="3"/><path d="m6 9 3 3-3 3m6 0h5"/></svg>Git</span><button type="button" class="permalink" aria-label="复制链接 · 本地分支" title="复制链接"><svg aria-hidden="true" viewBox="0 0 24 24" width="20" height="20" stroke="currentColor" fill="none" stroke-width="1.9" stroke-linejoin="round" stroke-linecap="round"><path d="m9 15 6-6m-4-2 2-2a4.25 4.25 0 0 1 6 6l-2 2m-4 4-2 2a4.25 4.25 0 0 1-6-6l2-2"/></svg><svg aria-hidden="true" viewBox="0 0 24 24" width="20" height="20" stroke="currentColor" fill="none" stroke-width="1.9" stroke-linejoin="round" stroke-linecap="round"><path d="m4 12 5 5L20 6"/></svg></button></div>
+<h3>本地分支</h3><pre id="body-git-branch">git branch --list</pre><p class="note">列出本地分支，星号标出当前分支。</p>
+<div class="actions"><button type="button" class="copy" data-copy="git-branch" aria-label="复制 · 本地分支"><svg aria-hidden="true" viewBox="0 0 24 24" width="20" height="20" stroke="currentColor" fill="none" stroke-width="1.9" stroke-linejoin="round" stroke-linecap="round"><rect x="8" y="8" width="13" height="13" rx="3"/><path d="M5 16c-1.5 0-2-1-2-2V6q0-3 3-3h8q2 0 2 2"/></svg><svg aria-hidden="true" viewBox="0 0 24 24" width="20" height="20" stroke="currentColor" fill="none" stroke-width="1.9" stroke-linejoin="round" stroke-linecap="round"><path d="m4 12 5 5L20 6"/></svg><span>复制</span></button></div></article>
+<article class="prompts" id="refactor" data-type="prompts">
+<div class="row"><span class="label"><svg aria-hidden="true" viewBox="0 0 24 24" width="20" height="20" stroke="currentColor" fill="none" stroke-width="1.9" stroke-linejoin="round" stroke-linecap="round"><path fill="currentColor" stroke="none" d="M10 2Q10.8 12 20 13 10.8 14 10 24 9.2 14 0 13 9.2 12 10 2ZM19 0Q19.5 5 24 5.4 19.5 6 19 11 18.5 6 14 5.4 18.5 5 19 0Z"/></svg>AI 提示词</span><button type="button" class="permalink" aria-label="复制链接 · 安全重构" title="复制链接"><svg aria-hidden="true" viewBox="0 0 24 24" width="20" height="20" stroke="currentColor" fill="none" stroke-width="1.9" stroke-linejoin="round" stroke-linecap="round"><path d="m9 15 6-6m-4-2 2-2a4.25 4.25 0 0 1 6 6l-2 2m-4 4-2 2a4.25 4.25 0 0 1-6-6l2-2"/></svg><svg aria-hidden="true" viewBox="0 0 24 24" width="20" height="20" stroke="currentColor" fill="none" stroke-width="1.9" stroke-linejoin="round" stroke-linecap="round"><path d="m4 12 5 5L20 6"/></svg></button></div>
+<h3>安全重构</h3><pre id="body-refactor">精简下面的代码，保持公开接口、输出和错误处理行为不变。给出最小改动的 diff 和一个回归测试，用一句话说明取舍。</pre>
+<div class="actions"><button type="button" class="copy" data-copy="refactor" aria-label="复制 · 安全重构"><svg aria-hidden="true" viewBox="0 0 24 24" width="20" height="20" stroke="currentColor" fill="none" stroke-width="1.9" stroke-linejoin="round" stroke-linecap="round"><rect x="8" y="8" width="13" height="13" rx="3"/><path d="M5 16c-1.5 0-2-1-2-2V6q0-3 3-3h8q2 0 2 2"/></svg><svg aria-hidden="true" viewBox="0 0 24 24" width="20" height="20" stroke="currentColor" fill="none" stroke-width="1.9" stroke-linejoin="round" stroke-linecap="round"><path d="m4 12 5 5L20 6"/></svg><span>复制</span></button></div></article>
+<article class="markdown" id="decision-record" data-type="markdown">
+<div class="row"><span class="label"><svg aria-hidden="true" viewBox="0 0 24 24" width="20" height="20" stroke="currentColor" fill="none" stroke-width="1.9" stroke-linejoin="round" stroke-linecap="round"><path d="M3 5h18M3 10h10M3 15h18M3 20h14"/></svg>Markdown</span><button type="button" class="permalink" aria-label="复制链接 · 决策记录" title="复制链接"><svg aria-hidden="true" viewBox="0 0 24 24" width="20" height="20" stroke="currentColor" fill="none" stroke-width="1.9" stroke-linejoin="round" stroke-linecap="round"><path d="m9 15 6-6m-4-2 2-2a4.25 4.25 0 0 1 6 6l-2 2m-4 4-2 2a4.25 4.25 0 0 1-6-6l2-2"/></svg><svg aria-hidden="true" viewBox="0 0 24 24" width="20" height="20" stroke="currentColor" fill="none" stroke-width="1.9" stroke-linejoin="round" stroke-linecap="round"><path d="m4 12 5 5L20 6"/></svg></button></div>
+<h3>决策记录</h3><pre id="body-decision-record"># [决策标题]
+
+**状态** — 提议中
+
+## 背景
+[问题与限制条件]
+
+## 备选方案
+- [方案 A 及其代价]
+- [方案 B 及其代价]
+
+## 决策
+[选定的方案及理由]
+
+## 影响
+[风险及重新评估的条件]</pre>
+<div class="actions"><button class="more" type="button" aria-expanded="false" aria-controls="body-decision-record">展开全文<svg aria-hidden="true" viewBox="0 0 24 24" width="20" height="20" stroke="currentColor" fill="none" stroke-width="1.9" stroke-linejoin="round" stroke-linecap="round"><path d="m6 9 6 6 6-6"/></svg></button><button type="button" class="copy" data-copy="decision-record" aria-label="复制 · 决策记录"><svg aria-hidden="true" viewBox="0 0 24 24" width="20" height="20" stroke="currentColor" fill="none" stroke-width="1.9" stroke-linejoin="round" stroke-linecap="round"><rect x="8" y="8" width="13" height="13" rx="3"/><path d="M5 16c-1.5 0-2-1-2-2V6q0-3 3-3h8q2 0 2 2"/></svg><svg aria-hidden="true" viewBox="0 0 24 24" width="20" height="20" stroke="currentColor" fill="none" stroke-width="1.9" stroke-linejoin="round" stroke-linecap="round"><path d="m4 12 5 5L20 6"/></svg><span>复制</span></button></div></article></div>
+<div class="empty" hidden><p>没有找到匹配的片段。</p><button type="button" id="reset">查看全部片段</button></div>
+</section>
+<section id="import">
+<details open>
+<summary>如何导入 <svg aria-hidden="true" viewBox="0 0 24 24" width="20" height="20" stroke="currentColor" fill="none" stroke-width="1.9" stroke-linejoin="round" stroke-linecap="round"><path d="m6 9 6 6 6-6"/></svg></summary>
+<ol><li><a class="download" href="../developer-zh.json" download="developer-zh.json">下载 JSON 文件</a>。用 iPhone 或 iPad 时，请先保存到「文件」。</li>
+<li>打开片盘的齿轮菜单，选择「<strong>导入备份…</strong>」，选取下载的文件。在 Mac 上再点「<strong>合并导入</strong>」。</li>
+<li>点左上角的拼盘名称，切换到 <strong>开发者常用片段</strong>。</li></ol>
+<p>导入会保留原有卡片，重复导入会跳过完全相同的片段。中英文片段包可以同时保留。</p>
+</details>
+</section>
+<section id="app">
+<div class="about">
+<span class="brand"><img src="../../icon.png" alt="" width="42" height="42">片盘</span>
+<h2>把常用的，存成自己的片段库。</h2>
+<p>常用命令、链接和文字都可以放进片盘。在 Mac 上按 Control + Option + 空格，搜索后按回车复制。在 iPhone 和 iPad 上，轻点卡片就能复制。离线可用，也可开启 iCloud 同步。</p>
+<p class="price">美区 US$4.99 · 一次买断，Mac、iPhone 和 iPad 通用</p>
+<a class="primary" href="https://apps.apple.com/app/apple-store/id6848228675?pt=129100970&amp;ct=PianPanDevPack&amp;mt=8">前往 App Store <svg aria-hidden="true" viewBox="0 0 24 24" width="20" height="20" stroke="currentColor" fill="none" stroke-width="1.9" stroke-linejoin="round" stroke-linecap="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
+</div>
+<div class="demoKeys" aria-hidden="true"><div class="keys"><kbd>⌃<small>control</small></kbd><kbd>⌥<small>option</small></kbd><kbd>空格</kbd></div>
+<div class="result"><svg aria-hidden="true" viewBox="0 0 24 24" width="20" height="20" stroke="currentColor" fill="none" stroke-width="1.9" stroke-linejoin="round" stroke-linecap="round"><rect x="2" y="4" width="20" height="16" rx="3"/><path d="m6 9 3 3-3 3m6 0h5"/></svg> <code>git log --oneline -10</code><b>↵</b></div></div>
+</section>
+</main>
+<footer><span>PianPan · Mac、iPhone 和 iPad</span><a href="../../support.html#zh">使用支持</a><a href="../../privacy.html#zh">隐私政策</a></footer>
+<div class="toast" role="status" hidden></div>
+<dialog aria-labelledby="manual-title"><form method="dialog"><h2 id="manual-title">请选择并复制以下内容</h2>
+<textarea readonly aria-labelledby="manual-title"></textarea><button class="dark">完成</button></form></dialog>
+</body></html>

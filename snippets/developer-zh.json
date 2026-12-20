@@ -1,0 +1,155 @@
+{
+  "version": 2,
+  "decks": [
+    {
+      "id": "0209D405-705B-47EF-9C26-4BE0941B6636",
+      "name": "开发者常用片段",
+      "tint": "mint"
+    }
+  ],
+  "folders": [
+    {
+      "id": "AFF20EB7-4421-4E62-8FBC-772E5343EB1B",
+      "name": "Git",
+      "tint": "honey",
+      "icon": "terminal",
+      "deckID": "0209D405-705B-47EF-9C26-4BE0941B6636"
+    },
+    {
+      "id": "47754F6B-B2F5-4549-8386-5680BC01B4B0",
+      "name": "提示词",
+      "tint": "iris",
+      "icon": "sparkles",
+      "deckID": "0209D405-705B-47EF-9C26-4BE0941B6636"
+    },
+    {
+      "id": "CFE7D88F-E838-477A-ABB1-38E6EEA273C2",
+      "name": "Markdown",
+      "tint": "rose",
+      "icon": "doc.text",
+      "deckID": "0209D405-705B-47EF-9C26-4BE0941B6636"
+    }
+  ],
+  "snippets": [
+    {
+      "id": "A5293312-7796-4A7E-AA98-BF426A376259",
+      "title": "最近 10 次提交",
+      "text": "git log --oneline -10",
+      "folderID": "AFF20EB7-4421-4E62-8FBC-772E5343EB1B",
+      "deckID": "0209D405-705B-47EF-9C26-4BE0941B6636",
+      "favorite": false,
+      "modified": 819478727,
+      "example": false
+    },
+    {
+      "id": "81B54E14-9B35-4E0D-A7BB-4F245D4E9214",
+      "title": "未暂存文件",
+      "text": "git diff --name-only",
+      "folderID": "AFF20EB7-4421-4E62-8FBC-772E5343EB1B",
+      "deckID": "0209D405-705B-47EF-9C26-4BE0941B6636",
+      "favorite": false,
+      "modified": 819478727,
+      "example": false
+    },
+    {
+      "id": "2AE4D8A6-4F6E-4774-8C09-1DEB777DBCC6",
+      "title": "暂存改动统计",
+      "text": "git diff --cached --stat",
+      "folderID": "AFF20EB7-4421-4E62-8FBC-772E5343EB1B",
+      "deckID": "0209D405-705B-47EF-9C26-4BE0941B6636",
+      "favorite": false,
+      "modified": 819478727,
+      "example": false
+    },
+    {
+      "id": "978D2ACC-0632-41E0-8495-C8A9504DE75B",
+      "title": "本地分支",
+      "text": "git branch --list",
+      "folderID": "AFF20EB7-4421-4E62-8FBC-772E5343EB1B",
+      "deckID": "0209D405-705B-47EF-9C26-4BE0941B6636",
+      "favorite": false,
+      "modified": 819478727,
+      "example": false
+    },
+    {
+      "id": "11687A5C-95E1-440F-8D74-15C284F0CD3E",
+      "title": "代码审查",
+      "text": "审查下面的代码变更，找出会影响程序行为的缺陷。按影响程度排序，逐条列出文件与行号、能触发问题的输入，以及最小修复方案。若没有发现缺陷，指出尚未验证的部分。",
+      "folderID": "47754F6B-B2F5-4549-8386-5680BC01B4B0",
+      "deckID": "0209D405-705B-47EF-9C26-4BE0941B6636",
+      "favorite": false,
+      "modified": 819478727,
+      "example": false
+    },
+    {
+      "id": "28F1108F-F825-4E74-95A6-2E9F711EE0EE",
+      "title": "边界测试",
+      "text": "根据函数约定列一张精简的测试表，覆盖正常输入、边界值和无效输入。每行写明预期结果，以及这项测试能发现的缺陷。约定不明确的地方请单独标注。",
+      "folderID": "47754F6B-B2F5-4549-8386-5680BC01B4B0",
+      "deckID": "0209D405-705B-47EF-9C26-4BE0941B6636",
+      "favorite": false,
+      "modified": 819478727,
+      "example": false
+    },
+    {
+      "id": "DBA4D74B-A370-4E92-A130-C4FFDD7E0E5C",
+      "title": "故障定位",
+      "text": "阅读下面的报错和调用栈，把已知事实与推测分开。按可能性列出两个原因，各给出一项只读检查，并说明什么结果能排除该原因。",
+      "folderID": "47754F6B-B2F5-4549-8386-5680BC01B4B0",
+      "deckID": "0209D405-705B-47EF-9C26-4BE0941B6636",
+      "favorite": false,
+      "modified": 819478727,
+      "example": false
+    },
+    {
+      "id": "25356A8A-7035-42DE-BA44-23D461EC0113",
+      "title": "安全重构",
+      "text": "精简下面的代码，保持公开接口、输出和错误处理行为不变。给出最小改动的 diff 和一个回归测试，用一句话说明取舍。",
+      "folderID": "47754F6B-B2F5-4549-8386-5680BC01B4B0",
+      "deckID": "0209D405-705B-47EF-9C26-4BE0941B6636",
+      "favorite": false,
+      "modified": 819478727,
+      "example": false
+    },
+    {
+      "id": "34C53F65-70D7-4F3C-BE3B-F06DB35E9820",
+      "title": "PR 描述",
+      "text": "## 背景\n[要解决什么问题？]\n\n## 改动\n- [改了什么，为什么这样改？]\n\n## 验证\n- [ ] [操作步骤及预期结果]\n\n## 回退\n[如何撤销这次改动？]",
+      "folderID": "CFE7D88F-E838-477A-ABB1-38E6EEA273C2",
+      "deckID": "0209D405-705B-47EF-9C26-4BE0941B6636",
+      "favorite": false,
+      "modified": 819478727,
+      "example": false
+    },
+    {
+      "id": "0B4C2330-8550-4F81-AA6E-3E8EECBA86CE",
+      "title": "Bug 报告",
+      "text": "## 环境\n[应用版本、操作系统和设备]\n\n## 复现步骤\n1. [初始状态]\n2. [触发操作]\n\n## 预期结果\n[预期行为]\n\n## 实际结果\n[实际行为及出现频率]\n\n## 证据\n[已脱敏的日志或截图]",
+      "folderID": "CFE7D88F-E838-477A-ABB1-38E6EEA273C2",
+      "deckID": "0209D405-705B-47EF-9C26-4BE0941B6636",
+      "favorite": false,
+      "modified": 819478727,
+      "example": false
+    },
+    {
+      "id": "FB63D3E4-809C-4152-BC0A-093936E4A18E",
+      "title": "更新日志",
+      "text": "## [版本号] — [YYYY-MM-DD]\n\n### 新增\n- [用户现在可以做什么]\n\n### 修复\n- [问题表现及触发条件]\n\n### 升级说明\n- [升级时需要执行的操作，如有]",
+      "folderID": "CFE7D88F-E838-477A-ABB1-38E6EEA273C2",
+      "deckID": "0209D405-705B-47EF-9C26-4BE0941B6636",
+      "favorite": false,
+      "modified": 819478727,
+      "example": false
+    },
+    {
+      "id": "8530E04D-4082-494F-86BC-3E7A258ABC6E",
+      "title": "决策记录",
+      "text": "# [决策标题]\n\n**状态** — 提议中\n\n## 背景\n[问题与限制条件]\n\n## 备选方案\n- [方案 A 及其代价]\n- [方案 B 及其代价]\n\n## 决策\n[选定的方案及理由]\n\n## 影响\n[风险及重新评估的条件]",
+      "folderID": "CFE7D88F-E838-477A-ABB1-38E6EEA273C2",
+      "deckID": "0209D405-705B-47EF-9C26-4BE0941B6636",
+      "favorite": false,
+      "modified": 819478727,
+      "example": false
+    }
+  ]
+}

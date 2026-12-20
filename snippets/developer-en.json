@@ -1,0 +1,155 @@
+{
+  "version": 2,
+  "decks": [
+    {
+      "id": "912F974B-F2A6-4936-B5D5-C5F3E6D51D94",
+      "name": "Developer snippets",
+      "tint": "mint"
+    }
+  ],
+  "folders": [
+    {
+      "id": "483C00A9-E979-4A96-9931-7B4E4F27A8C6",
+      "name": "Git",
+      "tint": "honey",
+      "icon": "terminal",
+      "deckID": "912F974B-F2A6-4936-B5D5-C5F3E6D51D94"
+    },
+    {
+      "id": "9258432C-7C92-4066-8B75-B42EE584FA0E",
+      "name": "Prompts",
+      "tint": "iris",
+      "icon": "sparkles",
+      "deckID": "912F974B-F2A6-4936-B5D5-C5F3E6D51D94"
+    },
+    {
+      "id": "B9126256-8103-4469-9DC4-63C494E3484A",
+      "name": "Markdown",
+      "tint": "rose",
+      "icon": "doc.text",
+      "deckID": "912F974B-F2A6-4936-B5D5-C5F3E6D51D94"
+    }
+  ],
+  "snippets": [
+    {
+      "id": "DCF3BB75-9977-4A21-B1FA-B04D1DA0835E",
+      "title": "Last 10 commits",
+      "text": "git log --oneline -10",
+      "folderID": "483C00A9-E979-4A96-9931-7B4E4F27A8C6",
+      "deckID": "912F974B-F2A6-4936-B5D5-C5F3E6D51D94",
+      "favorite": false,
+      "modified": 819478727,
+      "example": false
+    },
+    {
+      "id": "2B226BB5-C230-4A7D-B7F5-A2B50AC1B668",
+      "title": "Unstaged files",
+      "text": "git diff --name-only",
+      "folderID": "483C00A9-E979-4A96-9931-7B4E4F27A8C6",
+      "deckID": "912F974B-F2A6-4936-B5D5-C5F3E6D51D94",
+      "favorite": false,
+      "modified": 819478727,
+      "example": false
+    },
+    {
+      "id": "051AD5ED-1A2B-4707-8106-C8DD903255D8",
+      "title": "Staged change stats",
+      "text": "git diff --cached --stat",
+      "folderID": "483C00A9-E979-4A96-9931-7B4E4F27A8C6",
+      "deckID": "912F974B-F2A6-4936-B5D5-C5F3E6D51D94",
+      "favorite": false,
+      "modified": 819478727,
+      "example": false
+    },
+    {
+      "id": "850D923F-E6B7-45BB-9E8D-E9DC7181CE17",
+      "title": "Local branches",
+      "text": "git branch --list",
+      "folderID": "483C00A9-E979-4A96-9931-7B4E4F27A8C6",
+      "deckID": "912F974B-F2A6-4936-B5D5-C5F3E6D51D94",
+      "favorite": false,
+      "modified": 819478727,
+      "example": false
+    },
+    {
+      "id": "70D4978F-F808-472F-9C65-D46EDC50A10B",
+      "title": "Code review",
+      "text": "Review this diff for defects that change behavior. For each finding, cite the file and line, give a failing input and suggest a minimal fix. Rank by impact. If you find none, state what remains untested.",
+      "folderID": "9258432C-7C92-4066-8B75-B42EE584FA0E",
+      "deckID": "912F974B-F2A6-4936-B5D5-C5F3E6D51D94",
+      "favorite": false,
+      "modified": 819478727,
+      "example": false
+    },
+    {
+      "id": "8156871A-46B4-4157-8F31-39B733F27A0C",
+      "title": "Edge cases",
+      "text": "Turn this function’s contract into a small test table. Include a normal case, a boundary and an invalid input. Give the expected result and the bug each test would catch. Flag any undefined behavior.",
+      "folderID": "9258432C-7C92-4066-8B75-B42EE584FA0E",
+      "deckID": "912F974B-F2A6-4936-B5D5-C5F3E6D51D94",
+      "favorite": false,
+      "modified": 819478727,
+      "example": false
+    },
+    {
+      "id": "EF5AF236-6F68-430F-9920-885DC3231DE5",
+      "title": "Trace a failure",
+      "text": "Read the error and stack trace below. Separate observations from guesses. Rank two likely causes and give one read-only check for each, with the result that would rule it out.",
+      "folderID": "9258432C-7C92-4066-8B75-B42EE584FA0E",
+      "deckID": "912F974B-F2A6-4936-B5D5-C5F3E6D51D94",
+      "favorite": false,
+      "modified": 819478727,
+      "example": false
+    },
+    {
+      "id": "8E8AB410-4680-43C0-AB64-0578748611C2",
+      "title": "Refactor safely",
+      "text": "Simplify this code while preserving its public API, output and error behavior. Show the smallest useful diff and one regression test. Explain any trade-off in a sentence.",
+      "folderID": "9258432C-7C92-4066-8B75-B42EE584FA0E",
+      "deckID": "912F974B-F2A6-4936-B5D5-C5F3E6D51D94",
+      "favorite": false,
+      "modified": 819478727,
+      "example": false
+    },
+    {
+      "id": "CFB47071-3C8C-47A8-BED7-6C28AE7D0A0C",
+      "title": "PR description",
+      "text": "## Why\n[What was broken or missing?]\n\n## Changes\n- [What changed and why?]\n\n## Verification\n- [ ] [Steps and expected result]\n\n## Rollback\n[How can we undo this change?]",
+      "folderID": "B9126256-8103-4469-9DC4-63C494E3484A",
+      "deckID": "912F974B-F2A6-4936-B5D5-C5F3E6D51D94",
+      "favorite": false,
+      "modified": 819478727,
+      "example": false
+    },
+    {
+      "id": "99BE0BAC-C7F1-40FB-89BC-3D8B61A3A093",
+      "title": "Bug report",
+      "text": "## Environment\n[App version, OS and device]\n\n## Steps to reproduce\n1. [Starting state]\n2. [Action]\n\n## Expected\n[Result]\n\n## Actual\n[Result and frequency]\n\n## Evidence\n[Redacted log or screenshot]",
+      "folderID": "B9126256-8103-4469-9DC4-63C494E3484A",
+      "deckID": "912F974B-F2A6-4936-B5D5-C5F3E6D51D94",
+      "favorite": false,
+      "modified": 819478727,
+      "example": false
+    },
+    {
+      "id": "8BD934C8-BA0D-4A25-A7C1-BA6041A5D2E7",
+      "title": "Release notes",
+      "text": "## [Version] — [YYYY-MM-DD]\n\n### Added\n- [What users can do now]\n\n### Fixed\n- [Symptom and when it occurred]\n\n### Upgrade notes\n- [Action required, if any]",
+      "folderID": "B9126256-8103-4469-9DC4-63C494E3484A",
+      "deckID": "912F974B-F2A6-4936-B5D5-C5F3E6D51D94",
+      "favorite": false,
+      "modified": 819478727,
+      "example": false
+    },
+    {
+      "id": "526CE7E4-66F4-4E4E-9B9E-CC4AB94BEBBE",
+      "title": "Decision record",
+      "text": "# [Decision]\n\n**Status** — Proposed\n\n## Context\n[Problem and constraint]\n\n## Options\n- [Option A and its cost]\n- [Option B and its cost]\n\n## Decision\n[Choice and reason]\n\n## Consequences\n[Risk and when to revisit]",
+      "folderID": "B9126256-8103-4469-9DC4-63C494E3484A",
+      "deckID": "912F974B-F2A6-4936-B5D5-C5F3E6D51D94",
+      "favorite": false,
+      "modified": 819478727,
+      "example": false
+    }
+  ]
+}
