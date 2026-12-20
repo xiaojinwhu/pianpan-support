@@ -31,10 +31,10 @@
 <p>Apple’s system authentication checks your identity. PianPan receives no biometric data or device passcode. Enabling the lock disables keyboard sharing. The lock protects the interface. It does not encrypt library files, exports or the clipboard.</p>
 <h2>Clipboard history in 1.4</h2>
 <p><strong>Mac.</strong> Paste Once reads the current clipboard text on request. Automatic capture is off by default. PianPan remembers your choice on this Mac. If you turn it on and confirm, PianPan checks for newly copied text while it is running and unlocked, even when only the menu bar icon is visible. A dot on the icon indicates active capture. Turn off capture to stop new reads. Pausing leaves existing history in memory. Display sleep, Mac sleep and user switching clear history.</p>
-<p>PianPan skips its own copies and items with recognized sensitive-content markers. Other apps may copy passwords or verification codes without marking them. Pause capture before copying private information.</p>
+<p>Automatic capture skips PianPan’s own copies. Both capture and Paste Once skip items with recognized sensitive-content markers. Other apps may copy passwords or verification codes without marking them. Pause capture before copying private information.</p>
 <p><strong>iPhone and iPad.</strong> PianPan adds text to history only when you tap the system Paste button in Clipboard. There is no background monitoring.</p>
 <p><strong>All devices.</strong> History holds up to 50 distinct plain-text entries in memory on this device, each up to 64 KiB. It excludes images and files. PianPan never sends this history to the developer or includes it in iCloud sync or exported backups. New entries displace the oldest ones when history is full. You can remove one entry or clear the list. Locking PianPan or quitting the app clears the list.</p>
-<p>Save as Snippet adds the selected text to the current board. Like other saved snippets, it can then be exported and, if enabled, synced through iCloud. Clearing history leaves saved snippets and the system clipboard unchanged.</p>
+<p>Save as Snippet moves the selected text from history to the current board. Like other saved snippets, it can then be exported and, if enabled, synced through iCloud. Clearing history leaves saved snippets and the system clipboard unchanged.</p>
 <h2>Copying and exporting in both versions</h2>
 <p>When you copy text in PianPan, the app writes it to the system clipboard. Other apps and Apple’s Universal Clipboard may access copied text. Version 1.3 does not monitor the clipboard or keep a clipboard history. Files you export are plain-text JSON. A folder you select may sync through a separate service. Keep passwords and other secrets out of the app.</p>
 <h2>Retention and deletion</h2>
@@ -60,10 +60,10 @@
 <p>由 Apple 系统完成身份验证。片盘无法获取生物识别数据或设备密码。开启应用锁后，将关闭键盘共享。应用锁保护界面，不加密片段库、备份或剪贴板。</p>
 <h2>1.4 的剪贴板历史</h2>
 <p><strong>Mac 版</strong>支持点「粘贴一次」读取当前剪贴板的文字。自动监听默认关闭，片盘会在这台 Mac 上记住你的选择。你开启并确认后，片盘会在运行且应用已解锁时检查新复制的文字。关闭主窗口、只保留菜单栏图标时也会继续记录。图标上的圆点表示正在记录。关闭开关即可停止读取，已有历史仍保留在内存中。显示器或 Mac 进入睡眠、切换用户时会清空历史。</p>
-<p>片盘会跳过自己复制的内容和带有可识别敏感标记的项目。其他应用可能没有为密码、验证码等添加标记。复制私人信息前，请先暂停记录。</p>
+<p>自动记录会跳过片盘自己复制的内容。自动记录和「粘贴一次」都会跳过带有可识别敏感标记的项目。其他应用可能没有为密码、验证码等添加标记。复制私人信息前，请先暂停记录。</p>
 <p><strong>iPhone 和 iPad 版</strong>仅在你打开「剪贴板」并点按系统「粘贴」按钮时，才会将文字加入历史，不在后台监听。</p>
 <p><strong>所有设备</strong>均仅在本机内存中暂存最近 50 条纯文本，相同文字合并为一条。每条最多 64 KiB，不收录图片或文件。片盘不会把历史记录发给开发者，也不会将其纳入 iCloud 同步或导出的备份。达到上限后，最早的记录会被新记录替换。你可以逐条删除或清空列表。锁定片盘或退出应用时，列表会自动清空。</p>
-<p>选择「存为片段」会将所选文字保存到当前拼盘，与其他片段一样可以导出，开启 iCloud 同步后也会同步。清除历史不会删除已存片段，也不会清空系统剪贴板。</p>
+<p>选择「存为片段」会将所选文字从历史移到当前拼盘，与其他片段一样可以导出，开启 iCloud 同步后也会同步。清除历史不会删除已存片段，也不会清空系统剪贴板。</p>
 <h2>两个版本的复制和导出</h2>
 <p>在片盘执行复制时，所选文字会写入系统剪贴板。其他应用和 Apple 通用剪贴板可能访问已复制的内容。1.3 版不监听剪贴板，也不保存剪贴板历史。导出的 JSON 文件是明文。你选择的目录可能由其他服务同步。请勿保存密码等敏感信息。</p>
 <h2>保留与删除</h2>

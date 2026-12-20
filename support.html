@@ -24,8 +24,8 @@
 <p><strong>Mac.</strong> Click the clipboard in the toolbar or press ⇧⌘V in PianPan. Choose Paste Once for the current text. To keep track of future copies, turn on Capture copied text and choose Allow Capture. This setting persists across launches. Copy some text in another app, then return to Clipboard History and choose Save as Snippet. A dot on the menu bar icon means capture is active, even with the main window closed. Turn off the switch to pause before copying sensitive information.</p>
 <p><strong>iPhone and iPad.</strong> Copy the text, open PianPan, tap the clipboard in the top bar, then tap Paste. Choose Save as Snippet. Repeat for each item you want to add. PianPan does not monitor the clipboard in the background on these devices.</p>
 <h2>Why is something missing from history?</h2>
-<p>On Mac, try Paste Once or copy the text again after enabling capture. If macOS blocks access or asks each time, check the paste permission for PianPan in System Settings. Display sleep, Mac sleep and user switching clear history. PianPan skips its own copies and items marked as sensitive by supported apps. No filter catches every secret.</p>
-<p>History keeps up to 50 nonempty plain-text entries in memory, each up to 64 KiB. Identical text moves back to the top. Images and files are excluded. You can copy an entry again, remove it or clear the whole list. Locking PianPan or quitting clears history. Only text you save as a snippet goes into your library and can sync if you enable iCloud. Clearing history leaves saved snippets and the system clipboard alone.</p>
+<p>On Mac, try Paste Once or copy the text again after enabling capture. If macOS blocks access or asks each time, check the paste permission for PianPan in System Settings. Display sleep, Mac sleep and user switching clear history. Automatic capture skips PianPan’s own copies. Both capture and Paste Once skip recognized sensitive items. Some apps leave sensitive text unmarked.</p>
+<p>History keeps up to 50 nonempty plain-text entries in memory, each up to 64 KiB. Identical text moves back to the top. Save as Snippet moves text out of history and skips duplicate plain-text cards on the same board. Images and files are excluded. You can copy an entry again, remove it or clear the whole list. Locking PianPan or quitting clears history. Only text you save as a snippet goes into your library and can sync if you enable iCloud. Clearing history leaves saved snippets and the system clipboard alone.</p>
 <h2>iPhone and iPad</h2>
 <p>Tap + to add a snippet. Tap a card to copy it. Touch and hold the card to edit it, or use its action menu.</p>
 <h2>Boards and templates</h2><p>Select the board title to switch boards or open Getting Started. Turn on Dynamic Template in the editor. Use <code>{{date}}</code>, <code>{{time}}</code> or <code>{{Name}}</code>. Choose Copy Original to keep the tokens.</p>
@@ -48,8 +48,8 @@
 <p><strong>在 Mac 上</strong>，点工具栏的剪贴板图标，或在片盘中按 ⇧⌘V。要加入当前的文字，点「粘贴一次」。要自动记录后续复制的文字，在「剪贴板历史」中打开「记录复制的文字」，点「允许记录」。下次启动时会保留这个设置。在其他应用里复制一段文字，回到剪贴板历史，点「存为片段」。菜单栏图标上的圆点表示正在记录，关闭主窗口后仍会继续。复制敏感信息前，请先关闭开关。</p>
 <p><strong>在 iPhone 和 iPad 上</strong>，复制文字后打开片盘，点顶部的剪贴板图标，再点「粘贴」和「存为片段」。每条文字都需要你主动粘贴，片盘不会在后台监听。</p>
 <h2>为什么在历史里找不到刚才的内容？</h2>
-<p>在 Mac 上，可先试试「粘贴一次」，或在开启记录后重新复制。如果 macOS 拒绝访问或每次都询问，请到「系统设置」检查片盘的粘贴权限。显示器或 Mac 进入睡眠、切换用户时会清空历史。片盘会跳过自己复制的内容，也会跳过带有可识别敏感标记的项目。并非所有私人信息都带有标记。</p>
-<p>历史仅在本机内存中暂存最近 50 条纯文本，每条最多 64 KiB。重复的文字会回到列表顶部，空白内容、图片和文件不会加入历史。你可以再次复制、逐条删除或清空列表。锁定片盘或退出应用也会清空历史。只有存为片段的文字才会进入片段库，并可按你的 iCloud 设置同步。清除历史不会删除已存片段，也不会清空系统剪贴板。</p>
+<p>在 Mac 上，可先试试「粘贴一次」，或在开启记录后重新复制。如果 macOS 拒绝访问或每次都询问，请到「系统设置」检查片盘的粘贴权限。显示器或 Mac 进入睡眠、切换用户时会清空历史。自动记录会跳过片盘自己复制的内容。自动记录和「粘贴一次」都会跳过带有可识别敏感标记的项目。并非所有私人信息都带有标记。</p>
+<p>历史仅在本机内存中暂存最近 50 条纯文本，每条最多 64 KiB。重复的文字会回到列表顶部，空白内容、图片和文件不会加入历史。存为片段后，文字会移出历史。当前拼盘已有相同的普通文本卡片时，不会再添加一张。你可以再次复制、逐条删除或清空列表。锁定片盘或退出应用也会清空历史。只有存为片段的文字才会进入片段库，并可按你的 iCloud 设置同步。清除历史不会删除已存片段，也不会清空系统剪贴板。</p>
 <h2>iPhone 和 iPad</h2><p>点加号新建片段。轻点卡片复制，长按或点卡片菜单即可编辑。</p>
 <h2>拼盘和模板</h2><p>点左上角标题切换拼盘或打开「快速上手」。在编辑页开启动态模板，试试 <code>{{date}}</code>、<code>{{time}}</code> 和 <code>{{姓名}}</code>。想保留占位符时，可以在卡片菜单选择「复制原文」。</p>
 <h2>键盘里找不到收藏</h2><p>请先收藏一条短文本，在片盘设置中开启键盘共享，再到系统「设置 → 通用 → 键盘 → 键盘」添加片盘键盘，用地球键切换。应用锁会关闭共享。键盘会跳过需填写的模板和超过 16 KB 的文字，无需允许完全访问。</p>
